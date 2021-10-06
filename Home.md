@@ -1,12 +1,19 @@
 ## What is Joomlatools Pages Server?
 
-Pages Server is an application server for [Joomlatools Pages](https://github.com/joomlatools/joomlatools-pages).  It can be used both as a local/remote development environment and/or to deploy applications in the cloud using any platform that supports Docker images, eg [Fly.io](https://fly.io/), [Google App Engine](https://cloud.google.com/appengine), [Google Cloud Run](https://cloud.google.com/run), [Digital Ocean App Plaform](https://www.digitalocean.com/products/app-platform/), [AWS Fargate](https://aws.amazon.com/fargate/), ...
+Pages Server is an application server  that is specially tailored for building and running [Joomlatools Pages](https://github.com/joomlatools/joomlatools-pages) sites and apps.  It’s both a local/remote development environment and a multi-site web server. You can run it locally using Docker Desktop, or remote using Gitpod, or deploy it on any cloud hosting that supports Docker images: [Fly.io](https://fly.io/), [Google App Engine](https://cloud.google.com/appengine), [Google Cloud Run](https://cloud.google.com/run), [Digital Ocean App Plaform](https://www.digitalocean.com/products/app-platform/), [AWS Fargate](https://aws.amazon.com/fargate/), ...
 
 Pages Server provides a great starting point for building Joomlatools Pages applications using PHP and is supported on  macOS, Linux, and Windows (via WSL2).
 
 ## Why Joomlatools Pages Server?
 
-Until now if had an issue building with Joomlatools Pages the best approach was to setup your site on a webserver and provide FTP access to allow us to help you. Pages Server makes this whole process as fluent as pushing a button ... you commit your code to your Github repo, and anyone with repo access can run and edit it either locally or on Gitpod.
+For the rebuild of [Joomlatools.com](https://www.joomlatools.com) we wanted a better a hosting solution that adheres to the [12 Factor App methodology](https://12factor.net), something traditional hosting cannot provide for. To solve this we decided to create our own application server. Pages Server fully implements 12 Factor best practices and makes developing and deployment Pages sites truly frictionless!
+
+## What problems does it solve?
+
+All of them!? But to pick a few
+
+- ... **FTP be gone**! Until now if had an issue building with Pages the best approach was to setup your site on a webserver and provide FTP access so others could assist you. Pages Server makes this whole process as fluent as pushing a button ... you commit your code to your Github repo, and anyone with repo access can run and edit it either locally or on Gitpod.
+
 
 ## Contributing
 
