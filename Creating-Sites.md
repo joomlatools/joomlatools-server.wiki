@@ -4,6 +4,8 @@ Pages Server offers a complete configurable multi-site environment. Unlike tradi
 
 By default, Pages Server starts with a single site located at `[APP_ROOT]/sites/default` Inside this directory is a fairly typical Pages install - and after running Pages Server, there is a 'Hello World' setup at `[APP_ROOT]/sites/default/pages/index.html.php`
 
+> [APP_ROOT] refers to the Apache root directory and depends on the context Pages Server is run in. By default APP_ROOT is `/var/www` while on Gitpod it's `/workspace/pages-server`
+
 The default site is configured as the default vhost. It is catching every request to any on port `8080` or `8443`. If not other vhosts are defined the default site will be used for any request. 
 
 > A default vhost never serves a request that was sent to an address/port that is used for name-based vhosts. If the request contained an unknown or no Host: header it is always served from the primary name-based vhost (the vhost for that address/port appearing first in the configuration file).
