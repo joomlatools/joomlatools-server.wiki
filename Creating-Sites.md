@@ -48,16 +48,41 @@ First we add a new site directory, `[APP_ROOT]/sites/www.example.com`, a good st
 
 #### Add the server.conf
 
-Next we add the server.conf file, `[APP_ROOT]/sites/www.example.com/config/apache/server.conf` which will be loaded by Apache and we setup the vhost.
+Next we add the `server.conf` file, `[APP_ROOT]/sites/www.example.com/config/apache/server.conf` which will be loaded by Apache and we setup the vhost. Setting up the vhost is very easy using the `vhost` macro, all we need is the following directive: 
 
 ````
-<VirtualHost *:8080>Use vhost  www.joomlatools.com
-
-        ServerName www.joomlatools.dev
-        ServerAlias help.joomlatools.dev
-        ServerAlias fly.joomlatools.dev
-    </VirtualHost>
+<VirtualHost *:8080>
+   Use vhost  www.example.com
+   ServerName www.example.com
+</VirtualHost>
 ````
+
+The `Use vhost [sitename]` contains the name of the directory we created for the site, while `ServerName [hostname]` contains the actual hostname. In our example both are the same.
+
+#### Add the vhost.conf
+
+Finally we add the `vhost.conf` file, `[APP_ROOT]/sites/www.example.com/config/apache/vhost.conf`, we only need to include the 'site' macro here:
+
+```
+Use site
+```
+
+#### Add the directory.conf (optional)
+
+Adding a `directory.conf` file, `[APP_ROOT]/sites/www.example.com/config/apache/directory.conf` is optional. Here you can include additional `RewriteRules` for your site. 
+
+## About sections
+
+Apache configuration directives in the various configuration files may apply to the entire server, or they may be restricted to apply only to particular directories, files, hosts, or URLs. Apache provides various section containers to change the scope of other configuration directives.
+
+In Pages server the naming of a sites `*.conf` files follows the name and scope of the different containers. This means that:
+
+- `server.conf` can contain directives that apply to the whole server scope.
+- `vhost.conf` can contain directives that apply to vhost scope
+- `directory.conf` can contain directives that apply to directory scope.
+
+For more info: http://httpd.apache.org/docs/current/sections.html
+
 ## About .htaccess
 
 The use of `.htaccess`is disabled disabled completely by default through the `AllowOverride None` directive. While you can re-enable this, its not recommended to do so. 
@@ -66,7 +91,7 @@ In general, you should only use .htaccess files when you don't have access to th
 
 .htaccess files should be used in a case where the content providers need to make configuration changes to the server on a per-directory basis, but do not have root access on the server system. In the event that the server administrator is not willing to make frequent configuration changes, it might be desirable to permit individual users to make these changes in .htaccess files for themselves. This is particularly true, for example, in cases where ISPs are hosting multiple user sites on a single machine, and want their users to be able to alter their configuration.
 
-For more info please read: https://httpd.apache.org/docs/2.4/howto/htaccess.html
+For more info: https://httpd.apache.org/docs/2.4/howto/htaccess.html
 
 
 
