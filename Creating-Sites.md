@@ -87,7 +87,7 @@ For more info: http://httpd.apache.org/docs/current/sections.html
 
 ## About .htaccess
 
-The use of `.htaccess`is disabled disabled completely by default through the `AllowOverride None` directive. While you can re-enable this, its not recommended to do so. 
+The use of `.htaccess`is disabled completely by default through the `AllowOverride None` directive. While you can re-enable this, its not recommended to do so. 
 
 In general, you should only use .htaccess files when you don't have access to the main server configuration file. There is, for example, a common misconception that user authentication should always be done in .htaccess files, and, in more recent years, another misconception that mod_rewrite directives must go in .htaccess files. This is simply not the case. You can put user authentication configurations in the main server configuration, and this is, in fact, the preferred way to do things. Likewise, mod_rewrite directives work better, in many respects, in the main server configuration.
 
