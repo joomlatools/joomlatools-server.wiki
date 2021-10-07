@@ -81,7 +81,7 @@ If you've been using the local development method, it's fairly straightforward t
 
 For this you'll need an [account with Fly.io](https://fly.io) and access to the CLI.
 
-### Installing Fly
+### Installing & Deploying Fly
 
 Almost all Fly actions are performed in the CLI, via their own utility called 'flyctl'.
 
@@ -92,6 +92,14 @@ Almost all Fly actions are performed in the CLI, via their own utility called 'f
 This will begin the process of building and deploying the Pages Server on fly.io - depending on the size, it may take around 10 minutes or more.
 
 Once complete, you can then run `flyctl open` to view the app in the browser.
+
+Congrats, all the development work you've done locally is now visible at the URL opened by Fly. You can also view the App's status in the Fly.io dashboard in the browser.
+
+It's recommended you [read the fly.io documentation](https://fly.io/docs/) - it's very clear, thorough and will help you get up and running in minutes.
+
+Conceptually, it's worth noting that using Fly in unlike the traditional development process, where you push all small changes to the server via FTP in increments, often in fairly quick succession.
+
+Because Fly needs a complete rebuild for every deployment, that method isn't particularly efficient. You're almost certainly better off with a local environment for development, regularly pushing major changes through the day.
 
 
 ## Using Gitpod IDE
@@ -106,3 +114,10 @@ You can find all the documentation for Gitpod here: [https://www.gitpod.io/docs/
 **Gitpod Demo**: If you want to give this repo a spin in Gitpod, just click this button and off you go. 
 
 [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/joomlatools/joomlatools-pages-server)
+
+This is probably not an ideal environment for pure development.
+
+It is however the absolute best method to get support for problems with Pages Server, for two reasons:
+
+1. You can quickly and easily test your issue on a fresh instance of Pages Server
+2. You can quickly publish that test to Gitpod and share it with other Pages users/developers to get help
