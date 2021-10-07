@@ -70,7 +70,28 @@ Then go to http://localhost:8080 in a browser and you should see the `Hello Worl
 
 You're now setup for local development. 
 
+You may want to also setup a local domain by editing your system hosts file and the vhost.conf of your Pages site, in addition to setting up SSL. ***NEED INSTRUCTIONS ADDED FOR THIS***
+
 NOTE: With Pages Server, the cache directory now resides at /volume/[site]/cache - you may need to periodically delete the contents of this directory to see changes made to your local project.
+
+## Deploying to Fly.io
+Fly.io is a hosting service run on Docker images. It enables you to launch a new server directly from a Docker image.
+
+If you've been using the local development method, it's fairly straightforward to get started with Fly.
+
+For this you'll need an [account with Fly.io](https://fly.io) and access to the CLI.
+
+### Installing Fly
+
+Almost all Fly actions are performed in the CLI, via their own utility called 'flyctl'.
+
+1. Install fly on MacOs, Linux, or Windows via [one of the methods detailed here.](https://fly.io/docs/getting-started/installing-flyctl/)
+2. If you already have a Fly account, use `flyctl auth login` in the CLI to login to fly. [Details](https://fly.io/docs/getting-started/login-to-fly/).
+3. If you're not already in the root directory of your Pages Server, navigate there, then run `flyctl deploy'
+
+This will begin the process of building and deploying the Pages Server on fly.io - depending on the size, it may take around 10 minutes or more.
+
+Once complete, you can then run `flyctl open` to view the app in the browser.
 
 
 ## Using Gitpod IDE
