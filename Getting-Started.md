@@ -99,7 +99,15 @@ This is probably not an ideal environment for pure development. It is however th
 
 # Deployment
 
-Joomlatools Server can be deployed on any Cloud Hosting provider that supports Docker. Here is a list of options:
+### Cloud Native 
+
+[Cloud native](https://en.wikipedia.org/wiki/Cloud_native_computing) computing is an approach in software development that utilizes cloud computing to _"build and run scalable applications in modern, dynamic environments such as public, private, and hybrid clouds_". 
+
+Technologies such as containers, microservices, serverless functions and immutable infrastructure, deployed via declarative code are common elements of this architectural style.
+
+### Cloud Providers
+
+Joomlatools Server can be deployed on any Cloud Native infrastructure provider that supports Docker images. Here is a list of options:
 
 - [Fly.io](https://fly.io/)
 - [Google App Engine](https://cloud.google.com/appengine)
@@ -112,6 +120,12 @@ While you can run Pages Server anywhere it's been specifically optimised to run 
 
 > You don't need to take our word for it, but as far as we are concerned, Fly.io is the app hosting infrastucture you always wanted, and the only one you ever need. Period!
 
+### Differences with traditional hosting
+
+Conceptually, it's worth noting that using Fly in unlike the traditional development process, where you push all small changes to the server via (S)FTP in increments, often in fairly quick succession.
+
+Because Fly needs a complete rebuild for every deployment, that method isn't particularly efficient. You're almost certainly better off with a local environment for development or using Gitpod, regularly pushing major changes through the day.
+
 ## On Fly.io
 
 ### About
@@ -119,12 +133,6 @@ While you can run Pages Server anywhere it's been specifically optimised to run 
 [Fly](https://fly.io/) is a platform for applications that need to run globally. It runs your code close to users and scales compute in cities where your app is busiest.  
 
 Fly runs in [Firecracker microVMs](https://firecracker-microvm.github.io/). These are lightweight, secure virtual machines based on strong hardware virtualization. Workloads are safely isolated no matter where they’re running on the Fly infrastructure). These are lightweight, secure virtual machines based on strong hardware virtualisation. Workloads are safely isolated no matter where they’re running on the Fly infrastructure.
-
-#### Differences with traditional hosting
-
-Conceptually, it's worth noting that using Fly in unlike the traditional development process, where you push all small changes to the server via (S)FTP in increments, often in fairly quick succession.
-
-Because Fly needs a complete rebuild for every deployment, that method isn't particularly efficient. You're almost certainly better off with a local environment for development or using Gitpod, regularly pushing major changes through the day.
 
 ### Deploy
 
