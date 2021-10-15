@@ -92,12 +92,10 @@ You can find all the documentation for Gitpod here: [https://www.gitpod.io/docs/
 
 [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/joomlatools/joomlatools-server)
 
-This is probably not an ideal environment for pure development.
+This is probably not an ideal environment for pure development. It is however the absolute best method to collaborate with other developers,  get support for problems with Joomlatools Server, or showcase your work. It makes it very easy to:
 
-It is however the absolute best method to get support for problems with Joomlatools Server, for two reasons:
-
-1. You can quickly and easily test your issue on a fresh instance of Joomlatools Server
-2. You can quickly publish that test to Gitpod and share it with other users/developers to get help
+1. Quickly and easily test your issue on a fresh instance of Joomlatools Server
+2. Quickly publish that test to Gitpod and share it with other users/developers to get help
 
 ## Deployment
 
