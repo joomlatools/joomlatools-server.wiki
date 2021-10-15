@@ -120,7 +120,7 @@ While you can run Pages Server anywhere it's been specifically optimised to run 
 
 Fly runs in [Firecracker microVMs](https://firecracker-microvm.github.io/). These are lightweight, secure virtual machines based on strong hardware virtualization. Workloads are safely isolated no matter where they’re running on the Fly infrastructure). These are lightweight, secure virtual machines based on strong hardware virtualisation. Workloads are safely isolated no matter where they’re running on the Fly infrastructure.
 
-#### Differences with FTP hosting
+#### Differences with traditional hosting
 
 Conceptually, it's worth noting that using Fly in unlike the traditional development process, where you push all small changes to the server via FTP in increments, often in fairly quick succession.
 
