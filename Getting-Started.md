@@ -131,11 +131,15 @@ Almost all Fly actions are performed in the CLI, via their own utility called `f
 1. Install fly on MacOs, Linux, or Windows via [one of the methods detailed here.](https://fly.io/docs/getting-started/installing-flyctl/)
 2. If you already have a Fly account, use `flyctl auth login` in the CLI to login to fly. [Details](https://fly.io/docs/getting-started/login-to-fly/).
 
+#### Create an new app
+
 First you need to create the app. This step is only required of the app doesn't exist yet on fly. Fly will ask you in what region you want to initially deploy the app and it will generate a random app name for you and add it the fly.toml file. You can also specify an app name by adding --name flag.
 
 `flyctl launch`
 
 For more info see: https://fly.io/docs/flyctl/launch/
+
+#### Deploy your server
 
 Once the app is created you can deploy it using the following command. Fly will use your local Docker deamon if its' running, if not it will use a remote builder app.
 
@@ -147,6 +151,16 @@ This will begin the process of building and deploying the Joomlatools Server on 
 
 Congrats, all the development work you've done locally is now visible at the URL opened by Fly. You can also view the App's status in the Fly.io dashboard in the browser.
 
+##### Additional commands
+
+Also check out the following commands to get a feeling off the Flyctl.
+
+- `flyctl info`: https://fly.io/docs/flyctl/info/
+- `flyctl logs`: https://fly.io/docs/flyctl/logs/
+- `flyctl ssh`: https://fly.io/docs/flyctl/ssh/
+
+The Fly reference guide is a great resource to read next: https://fly.io/docs/reference/
+
 #### Documentation
 
 It's recommended you [read the fly.io documentation](https://fly.io/docs/) - it's very clear, thorough and will help you get up and running in minutes.
@@ -155,11 +169,4 @@ Conceptually, it's worth noting that using Fly in unlike the traditional develop
 
 Because Fly needs a complete rebuild for every deployment, that method isn't particularly efficient. You're almost certainly better off with a local environment for development, regularly pushing major changes through the day.
 
-##### Additional commands
-Also check out the following commands to get a feeling off the Flyctl.
 
-- `flyctl info`: https://fly.io/docs/flyctl/info/
-- `flyctl logs`: https://fly.io/docs/flyctl/logs/
-- `flyctl ssh`: https://fly.io/docs/flyctl/ssh/
-
-The Fly reference guide is a great resource to read next: https://fly.io/docs/reference/
