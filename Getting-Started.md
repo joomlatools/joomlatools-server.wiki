@@ -77,8 +77,6 @@ docker compose down --rmi all
 
 Before executing `docker compose up` to restart the local server.
 
-You may want to also setup a local domain by editing your system hosts file and the vhost.conf of your Pages site, in addition to setting up SSL. ***NEED INSTRUCTIONS ADDED FOR THIS***
-
 NOTE: With Joomlatools Server, the cache directory now resides at /volume/[site]/cache - you may need to periodically delete the contents of this directory to see changes made to your local project.
 
 ### Usinh Gitpod IDE
