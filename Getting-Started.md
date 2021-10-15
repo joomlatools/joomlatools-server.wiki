@@ -163,8 +163,4 @@ The Fly reference guide is a great resource to read next: https://fly.io/docs/re
 
 It's recommended you [read the fly.io documentation](https://fly.io/docs/) - it's very clear, thorough and will help you get up and running in minutes.
 
-Conceptually, it's worth noting that using Fly in unlike the traditional development process, where you push all small changes to the server via FTP in increments, often in fairly quick succession.
-
-Because Fly needs a complete rebuild for every deployment, that method isn't particularly efficient. You're almost certainly better off with a local environment for development, regularly pushing major changes through the day.
-
 
