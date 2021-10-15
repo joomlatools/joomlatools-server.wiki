@@ -124,7 +124,7 @@ While you can run Pages Server anywhere it's been specifically optimised to run 
 
 Conceptually, it's worth noting that using Fly in unlike the traditional development process, where you push all small changes to the server via (S)FTP in increments, often in fairly quick succession.
 
-Because Fly needs a complete rebuild for every deployment, that method isn't particularly efficient. You're almost certainly better off with a local environment for development or using Gitpod, regularly pushing major changes through the day.
+Because Cloud Native hosting needs a complete rebuild of the server for every deployment, that method isn't particularly efficient. You're almost certainly better off with a local environment for development or using Gitpod, regularly pushing major changes through the day, or automating this process using a CI/CD tool (Github Actions, ...)
 
 ## On Fly.io
 
