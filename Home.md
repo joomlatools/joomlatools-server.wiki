@@ -19,7 +19,7 @@ All of them!? But to pick a few
 
 ## Contributing
 
-Joomlatools Pages Server is an open source, community-driven project. Contributions are welcomed from everyone. We have [contributing guidelines](https://github.com/joomlatools/joomlatools-pages-server/wiki/Community#ways-to-contribute) to help you get started.
+Joomlatools Server is an open source, community-driven project. Contributions are welcomed from everyone. We have [contributing guidelines](https://github.com/joomlatools/joomlatools-pages-server/wiki/Community#ways-to-contribute) to help you get started.
 
 
 ## Contributors
