@@ -13,7 +13,7 @@ For the rebuild of [Joomlatools.com](https://www.joomlatools.com) we wanted a be
 
 All of them!? But to pick a few
 
-- ... **FTP be gone**! Until now if you had an issue building with Pages the best approach was to setup your site on a webserver and provide FTP access so others could assist you. Pages Server makes this whole process as fluent as pushing a button ... you commit your code to your Github repo, and anyone with repo access can run and edit it either locally or on Gitpod.
+- ... **FTP be gone**! Until now if you had an issue building with Pages the best approach was to setup your site on a webserver and provide FTP access so others could assist you. Joomlatools Server makes this whole process as fluent as pushing a button ... you commit your code to your Github repo, and anyone with repo access can run and edit it either locally or on Gitpod.
 
 - ... [todo]
 
