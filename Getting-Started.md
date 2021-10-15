@@ -9,15 +9,15 @@ First you need to install the source code on your local machine or create a new 
 The easiest way to get the code is to just download it. Click the `code` button and select `Download Zip` or use the following terminal command:
 
 ```
-curl https://github.com/joomlatools/joomlatools-pages-server/archive/refs/heads/master.tar.gz | tar -xz
+curl https://github.com/joomlatools/joomlatools-server/archive/refs/heads/master.tar.gz | tar -xz
 ```
 
 #### Via Composer
 
-You may also download Pages Server by issuing the [Composer](https://getcomposer.org/) `create-project` command in your terminal:
+You may also download Joomlatools Server by issuing the [Composer](https://getcomposer.org/) `create-project` command in your terminal:
 
 ```
-composer create-project joomlatools/pages-server [directory] --stability dev
+composer create-project joomlatools/joomlatools-server [directory] --stability dev
 ```
 
 For more info: https://getcomposer.org/doc/03-cli.md#create-project
@@ -27,7 +27,7 @@ For more info: https://getcomposer.org/doc/03-cli.md#create-project
 You can also **clone** the repository using Git by issueing the following command in your terminal: 
 
 ```
-git clone https://github.com/joomlatools/joomlatools-pages-server
+git clone https://github.com/joomlatools/joomlatools-server
 ```
 
 For more info: https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository
@@ -70,7 +70,7 @@ Then go to http://localhost:8080 in a browser and you should see the `Hello Worl
 
 You're now setup for local development. 
 
-**IMPORTANT**: If you pull any changes from the main Pages Server repo, you will need to execute this command in the CLI:
+**IMPORTANT**: If you pull any changes from the main Joomlatools Server repo, you will need to execute this command in the CLI:
 
 ```
 docker compose down --rmi all
@@ -80,7 +80,7 @@ Before executing `docker compose up` to restart the local server.
 
 You may want to also setup a local domain by editing your system hosts file and the vhost.conf of your Pages site, in addition to setting up SSL. ***NEED INSTRUCTIONS ADDED FOR THIS***
 
-NOTE: With Pages Server, the cache directory now resides at /volume/[site]/cache - you may need to periodically delete the contents of this directory to see changes made to your local project.
+NOTE: With Joomlatools Server, the cache directory now resides at /volume/[site]/cache - you may need to periodically delete the contents of this directory to see changes made to your local project.
 
 ## Deploying to Fly.io
 Fly.io is a hosting service run on Docker images. It enables you to launch a new server directly from a Docker image.
@@ -95,9 +95,9 @@ Almost all Fly actions are performed in the CLI, via their own utility called 'f
 
 1. Install fly on MacOs, Linux, or Windows via [one of the methods detailed here.](https://fly.io/docs/getting-started/installing-flyctl/)
 2. If you already have a Fly account, use `flyctl auth login` in the CLI to login to fly. [Details](https://fly.io/docs/getting-started/login-to-fly/).
-3. If you're not already in the root directory of your Pages Server, navigate there, then run `flyctl deploy'
+3. If you're not already in the root directory of your Joomlatools Server, navigate there, then run `flyctl deploy'
 
-This will begin the process of building and deploying the Pages Server on fly.io - depending on the size, it may take around 10 minutes or more.
+This will begin the process of building and deploying the Joomlatools Server on fly.io - depending on the size, it may take around 10 minutes or more.
 
 Once complete, you can then run `flyctl open` to view the app in the browser.
 
@@ -112,7 +112,7 @@ Because Fly needs a complete rebuild for every deployment, that method isn't par
 
 ## Using Gitpod IDE
 
-[Gitpod](https://www.gitpod.io/) provides a super simple way to develop with Joomlatools Pages using [VSCode](https://code.visualstudio.com/), straight from the browser. To get started make sure you have a clone or fork this repo, Gitpod offers support for  [GitHub](https://github.com/), [GitLab](https://gitlab.com) or [Bitbucket](https://bitbucket.org/) and either:
+[Gitpod](https://www.gitpod.io/) provides a super simple way to develop with Joomlatools Server using [VSCode](https://code.visualstudio.com/), straight from the browser. To get started make sure you have a clone or fork this repo, Gitpod offers support for  [GitHub](https://github.com/), [GitLab](https://gitlab.com) or [Bitbucket](https://bitbucket.org/) and either:
 
 1. Install the [Gitpod Chrome or Firefox extension](https://www.gitpod.io/docs/browser-extension/) and click the `Gitpod` button in the toolbar.
 2. Go to `http://gitpod.io#[my-repo-url-goes-here]`
@@ -121,11 +121,11 @@ You can find all the documentation for Gitpod here: [https://www.gitpod.io/docs/
 
 **Gitpod Demo**: If you want to give this repo a spin in Gitpod, just click this button and off you go. 
 
-[![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/joomlatools/joomlatools-pages-server)
+[![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/joomlatools/joomlatools-server)
 
 This is probably not an ideal environment for pure development.
 
-It is however the absolute best method to get support for problems with Pages Server, for two reasons:
+It is however the absolute best method to get support for problems with Joomlatools Server, for two reasons:
 
-1. You can quickly and easily test your issue on a fresh instance of Pages Server
-2. You can quickly publish that test to Gitpod and share it with other Pages users/developers to get help
+1. You can quickly and easily test your issue on a fresh instance of Joomlatools Server
+2. You can quickly publish that test to Gitpod and share it with other users/developers to get help
