@@ -1,10 +1,11 @@
-## What is Joomlatools Pages Server?
+## What is Joomlatools Server?
 
-Pages Server is an application server  that is specially tailored for building and running [Joomlatools Pages](https://github.com/joomlatools/joomlatools-pages) sites and apps.  It’s both a local/remote development environment and a multi-site web server. You can run it locally using Docker Desktop, or remote using Gitpod, or deploy it on any cloud hosting that supports Docker images: [Fly.io](https://fly.io/), [Google App Engine](https://cloud.google.com/appengine), [Google Cloud Run](https://cloud.google.com/run), [Digital Ocean App Plaform](https://www.digitalocean.com/products/app-platform/), [AWS Fargate](https://aws.amazon.com/fargate/), ...
+Pages Server is an application server  that is specially tailored for building and running [Joomlatools Pages](https://github.com/joomlatools/joomlatools-pages) sites and apps and is supported on  macOS, Linux, and Windows (via WSL2).
 
-Pages Server provides a great starting point for building Joomlatools Pages applications using PHP and is supported on  macOS, Linux, and Windows (via WSL2).
 
-## Why Joomlatools Pages Server?
+It’s both a local/remote development environment and a multi-site web server. You can run it locally using Docker Desktop, or remote using Gitpod, or deploy it on any cloud hosting that supports Docker images: [Fly.io](https://fly.io/), [Google App Engine](https://cloud.google.com/appengine), [Google Cloud Run](https://cloud.google.com/run), [Digital Ocean App Plaform](https://www.digitalocean.com/products/app-platform/), [AWS Fargate](https://aws.amazon.com/fargate/), ...
+
+## Why Joomlatools Server?
 
 For the rebuild of [Joomlatools.com](https://www.joomlatools.com) we wanted a better a hosting solution that adheres to the [12 Factor App methodology](https://12factor.net), something traditional hosting cannot provide for. To solve this we decided to create our own application server. Pages Server fully implements 12 Factor best practices and makes developing and deployment Pages sites truly frictionless!
 
