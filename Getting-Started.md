@@ -1,10 +1,10 @@
-## Installation
+# Installation
 
-### Getting the code
+## Getting the code
 
 First you need to install the source code on your local machine or create a new Git repo (in case you want to use Gitpod). 
 
-#### Via Download
+### Via Download
 
 The easiest way to get the code is to just download it. Click the `code` button and select `Download Zip` or use the following terminal command:
 
@@ -12,7 +12,7 @@ The easiest way to get the code is to just download it. Click the `code` button 
 curl https://github.com/joomlatools/joomlatools-server/archive/refs/heads/master.tar.gz | tar -xz
 ```
 
-#### Via Composer
+### Via Composer
 
 You may also download Joomlatools Server by issuing the [Composer](https://getcomposer.org/) `create-project` command in your terminal:
 
@@ -22,7 +22,7 @@ composer create-project joomlatools/joomlatools-server [directory] --stability d
 
 For more info: https://getcomposer.org/doc/03-cli.md#create-project
 
-#### Via Clone
+### Via Clone
 
 You can also **clone** the repository using Git by issueing the following command in your terminal: 
 
@@ -33,11 +33,11 @@ git clone https://github.com/joomlatools/joomlatools-server
 For more info: https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository
 
 
-#### Via Fork
+### Via Fork
 
 Finally you can also **fork** the repository through Github, this can only be done through the Github user interface. For mor information: https://docs.github.com/en/get-started/quickstart/fork-a-repo#fork-an-example-repository
 
-## Development
+# Development
 
 Once you have the code the approach you take will depend on what you're trying to achieve at the time:
 
@@ -47,7 +47,7 @@ Once you have the code the approach you take will depend on what you're trying t
 
 There are other scenarios of course, and provided you can work with a Docker image, it's likely to work.
 
-### Using your own IDE
+## Using your own IDE
 
 To develop locally, you will need:
 
@@ -79,7 +79,7 @@ Before executing `docker compose up` to restart the local server.
 
 NOTE: With Joomlatools Server, the cache directory now resides at /volume/[site]/cache - you may need to periodically delete the contents of this directory to see changes made to your local project.
 
-### Usinh Gitpod IDE
+## Using Gitpod IDE
 
 [Gitpod](https://www.gitpod.io/) provides a super simple way to develop with Joomlatools Server using [VSCode](https://code.visualstudio.com/), straight from the browser. To get started make sure you have a clone or fork this repo, Gitpod offers support for  [GitHub](https://github.com/), [GitLab](https://gitlab.com) or [Bitbucket](https://bitbucket.org/) and either:
 
@@ -97,7 +97,7 @@ This is probably not an ideal environment for pure development. It is however th
 1. Quickly and easily test your issue on a fresh instance of Joomlatools Server
 2. Quickly publish that test to Gitpod and share it with other users/developers to get help
 
-## Deployment
+# Deployment
 
 Joomlatools Server can be deployed on any Cloud Hosting provider that supports Docker. Here is a list of options:
 
@@ -111,9 +111,9 @@ While you can run Pages Server anywhere it's been specifically optimised to run 
 
 > You don't need to take our word for it, but as far as we are concerned, Fly.io is the app hosting infrastucture you always wanted, and the only one you ever need. Period!
 
-### On Fly.io
+## On Fly.io
 
-#### About
+### About
 
 [Fly](https://fly.io/) is a platform for applications that need to run globally. It runs your code close to users and scales compute in cities where your app is busiest.  
 
@@ -122,7 +122,7 @@ Fly is a platform for applications that need to run globally. It runs your code 
 
 Fly runs in Firecracker microVMs. These are lightweight, secure virtual machines based on strong hardware virtualization. Workloads are safely isolated no matter where they’re running on the Fly infrastructure). These are lightweight, secure virtual machines based on strong hardware virtualisation. Workloads are safely isolated no matter where they’re running on the Fly infrastructure.
 
-#### Deploy
+### Deploy
 
 If you've been using the local development method, it's fairly straightforward to get started with Fly. For this you'll need an [account with Fly.io](https://fly.io) and access to the CLI.
 
@@ -161,7 +161,7 @@ Also check out the following commands to get a feeling off the Flyctl.
 
 The Fly reference guide is a great resource to read next: https://fly.io/docs/reference/
 
-#### Documentation
+### Documentation
 
 It's recommended you [read the fly.io documentation](https://fly.io/docs/) - it's very clear, thorough and will help you get up and running in minutes.
 
