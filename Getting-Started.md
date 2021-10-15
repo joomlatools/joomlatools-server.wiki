@@ -103,8 +103,9 @@ Joomlatools Server can be deployed on any Cloud Hosting provider that supports D
 
 - [Fly.io](https://fly.io/)
 - [Google App Engine](https://cloud.google.com/appengine)
+- [Google Cloud Run](https://cloud.google.com/run)
 - [Digital Ocean App Platform](https://www.digitalocean.com/products/app-platform/)
-- [AWS Fargat](https://aws.amazon.com/fargate/)
+- [AWS Fargate](https://aws.amazon.com/fargate/)
 - ...
 
 While you can run Pages Server anywhere it's been specifically optimised to run on Fly. It will recognise when running on the Fly network and offers out of the box app syncing support (through a build in request forwarded) when you scale an app to [multiple regions on fly](https://fly.io/docs/reference/scaling/)
