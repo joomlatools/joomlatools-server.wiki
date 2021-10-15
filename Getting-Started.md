@@ -118,10 +118,7 @@ While you can run Pages Server anywhere it's been specifically optimised to run 
 
 [Fly](https://fly.io/) is a platform for applications that need to run globally. It runs your code close to users and scales compute in cities where your app is busiest.  
 
-Fly runs in [Firecracker microVMs](About Fly
-Fly is a platform for applications that need to run globally. It runs your code close to users and scales compute in cities where your app is busiest.
-
-Fly runs in Firecracker microVMs. These are lightweight, secure virtual machines based on strong hardware virtualization. Workloads are safely isolated no matter where they’re running on the Fly infrastructure). These are lightweight, secure virtual machines based on strong hardware virtualisation. Workloads are safely isolated no matter where they’re running on the Fly infrastructure.
+Fly runs in [Firecracker microVMs](https://firecracker-microvm.github.io/). These are lightweight, secure virtual machines based on strong hardware virtualization. Workloads are safely isolated no matter where they’re running on the Fly infrastructure). These are lightweight, secure virtual machines based on strong hardware virtualisation. Workloads are safely isolated no matter where they’re running on the Fly infrastructure.
 
 ### Deploy
 
