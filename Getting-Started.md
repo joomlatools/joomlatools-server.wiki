@@ -115,7 +115,7 @@ While you can run Pages Server anywhere it's been specifically optimised to run 
 
 #### About
 
-Fly is a platform for applications that need to run globally. It runs your code close to users and scales compute in cities where your app is busiest.  
+[Fly](https://fly.io/) is a platform for applications that need to run globally. It runs your code close to users and scales compute in cities where your app is busiest.  
 
 Fly runs in [Firecracker microVMs](About Fly
 Fly is a platform for applications that need to run globally. It runs your code close to users and scales compute in cities where your app is busiest.
