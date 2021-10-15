@@ -122,9 +122,9 @@ Fly runs in [Firecracker microVMs](https://firecracker-microvm.github.io/). Thes
 
 #### Differences with traditional hosting
 
-Conceptually, it's worth noting that using Fly in unlike the traditional development process, where you push all small changes to the server via FTP in increments, often in fairly quick succession.
+Conceptually, it's worth noting that using Fly in unlike the traditional development process, where you push all small changes to the server via (S)FTP in increments, often in fairly quick succession.
 
-Because Fly needs a complete rebuild for every deployment, that method isn't particularly efficient. You're almost certainly better off with a local environment for development, regularly pushing major changes through the day.
+Because Fly needs a complete rebuild for every deployment, that method isn't particularly efficient. You're almost certainly better off with a local environment for development or using Gitpod, regularly pushing major changes through the day.
 
 ### Deploy
 
