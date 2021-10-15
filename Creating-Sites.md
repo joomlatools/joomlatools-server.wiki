@@ -1,10 +1,10 @@
-Pages Server offers a complete configurable multi-site environment. Unlike traditional hosting Pages Server gives you complete control, you are not limited to per directory `.htaccess` Apache configuration, instead you can configure the Apache configuration for each site, setup vhosts and rewrite rules as you require. 
+Joomlatools Server offers a complete configurable multi-site environment. Unlike traditional hosting Joomlatools Server gives you complete control, you are not limited to per directory `.htaccess` Apache configuration, instead you can configure the Apache configuration for each site, setup vhosts and rewrite rules as you require. 
 
 ## Single Site
 
-By default, Pages Server starts with a single site located at `[APP_ROOT]/sites/default` Inside this directory is a fairly typical Pages install - and after running Pages Server, there is a 'Hello World' setup at `[APP_ROOT]/sites/default/pages/index.html.php`
+By default, Joomlatools Server starts with a single site located at `[APP_ROOT]/sites/default` Inside this directory is a fairly typical Pages install - and after running Joomlatools Server, there is a 'Hello World' setup at `[APP_ROOT]/sites/default/pages/index.html.php`
 
-> [APP_ROOT] refers to the Apache root directory and depends on the context Pages Server is run in. By default APP_ROOT is `/var/www` while on Gitpod it's `/workspace/pages-server`
+> [APP_ROOT] refers to the Apache root directory and depends on the context Pages Server is run in. By default APP_ROOT is `/var/www` while on Gitpod it's `/workspace/joomlatools-server`
 
 The default site is configured as the default vhost. It is catching every request to port `8080` or `8443`. If not other vhosts are defined the default site will be used for any request. 
 
@@ -26,17 +26,17 @@ With a bit of tweaking however, you can set up multiple sites within the `[APP_R
 
 The Apache configuration for each site is loaded automatically from `[APP_ROOT]/sites/[sitename]/config/apache/server.conf` file. This file is included by Apache acts as the configuration entrypoint. Please note that directives in the `server.conf` configuration file may apply to the entire server, you can thus also override server configuration. 
 
-To make configuration of a site easier Pages Server provides a number of Apache [macros](https://github.com/joomlatools/joomlatools-pages-server/tree/master/config/apache/macros) which contain default Apache directives specifically tailored to Pages. 
+To make configuration of a site easier Joomlatools Server provides a number of Apache [macros](https://github.com/joomlatools/joomlatools-server/tree/master/config/apache/macros) which contain default Apache directives specifically tailored to Pages. 
 
 #### 1. vhost
 
-The [vhost macro](https://github.com/joomlatools/joomlatools-pages-server/blob/master/config/apache/macros/vhost.conf) makes setting up a vhost very easy.
+The [vhost macro](https://github.com/joomlatools/joomlatools-server/blob/master/config/apache/macros/vhost.conf) makes setting up a vhost very easy.
 
 You can further fine-tune the vhost specific directives by adding your own `[APP_ROOT]/sites/[sitename]/config/apache/vhost.conf` file. For example to include additional `<Location></Location>` sections
 
 #### 2. site
 
-The [site macro](https://github.com/joomlatools/joomlatools-pages-server/blob/master/config/apache/macros/site.conf) provides all the necessary rewrite rules to make a site work. 
+The [site macro](https://github.com/joomlatools/joomlatools-server/blob/master/config/apache/macros/site.conf) provides all the necessary rewrite rules to make a site work. 
 
 You can further fine-tune the site specific directives by adding your own `[APP_ROOT]/sites/[sitename]/config/apache/directory.conf` file. For example to include additional `RewriteRule` directives. 
 
@@ -77,7 +77,7 @@ Adding a `directory.conf` file, `[APP_ROOT]/sites/www.example.com/config/apache/
 
 Apache configuration directives in the various configuration files may apply to the entire server, or they may be restricted to apply only to particular directories, files, hosts, or URLs. Apache provides various section containers to change the scope of other configuration directives.
 
-In Pages server the naming of a sites `*.conf` files follows the name and scope of the different containers. This means that:
+In Joomlatools server the naming of a sites `*.conf` files follows the name and scope of the different containers. This means that:
 
 - `server.conf` can contain directives that apply to the whole server scope.
 - `vhost.conf` can contain directives that apply to vhost scope
