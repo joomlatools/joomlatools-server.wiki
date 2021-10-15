@@ -122,7 +122,7 @@ Fly is a platform for applications that need to run globally. It runs your code 
 
 Fly runs in Firecracker microVMs. These are lightweight, secure virtual machines based on strong hardware virtualization. Workloads are safely isolated no matter where they’re running on the Fly infrastructure). These are lightweight, secure virtual machines based on strong hardware virtualisation. Workloads are safely isolated no matter where they’re running on the Fly infrastructure.
 
-#### Deploy to Fly
+#### Deploy
 
 If you've been using the local development method, it's fairly straightforward to get started with Fly. For this you'll need an [account with Fly.io](https://fly.io) and access to the CLI.
 
@@ -147,7 +147,7 @@ This will begin the process of building and deploying the Joomlatools Server on 
 
 Congrats, all the development work you've done locally is now visible at the URL opened by Fly. You can also view the App's status in the Fly.io dashboard in the browser.
 
-#### Further reading
+#### Documentation
 
 It's recommended you [read the fly.io documentation](https://fly.io/docs/) - it's very clear, thorough and will help you get up and running in minutes.
 
