@@ -19,13 +19,13 @@ All of them!? But to pick a few
 
 ## Contributing
 
-Joomlatools Server is an open source, community-driven project. Contributions are welcomed from everyone. We have [contributing guidelines](https://github.com/joomlatools/joomlatools-pages-server/wiki/Community#ways-to-contribute) to help you get started.
+Joomlatools Server is an open source, community-driven project. Contributions are welcomed from everyone. We have [contributing guidelines](https://github.com/joomlatools/joomlatools-server/wiki/Community#ways-to-contribute) to help you get started.
 
 
 ## Contributors
 
-See the list of [contributors](https://github.com/joomlatools/joomlatools-pages-server/contributors). Get your own name in the list and earn eternal fame!
+See the list of [contributors](https://github.com/joomlatools/joomlatools-server/contributors). Get your own name in the list and earn eternal fame!
 
 ## License
 
-The [software](https://github.com/joomlatools/joomlatools-pages) _free as in freedom_ open-source software licensed under the [AGPLv3 license](LICENSE.txt). The [documentation](https://github.com/joomlatools/joomlatools-pages/wiki) is  licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial 4.0 International License</a>.
+The [software](https://github.com/joomlatools/joomlatools-server) _free as in freedom_ open-source software licensed under the [AGPLv3 license](LICENSE.txt). The [documentation](https://github.com/joomlatools/joomlatools-server/wiki) is  licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial 4.0 International License</a>.
