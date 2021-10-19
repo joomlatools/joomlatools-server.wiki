@@ -7,7 +7,7 @@ It’s both a local/remote development environment and a multi-site web server. 
 
 ## Why Joomlatools Server?
 
-For the rebuild of [Joomlatools.com](https://www.joomlatools.com) we wanted a better a hosting solution that adheres to the [12 Factor App methodology](https://12factor.net), something traditional hosting cannot provide for. To solve this we decided to create our own application server. Joomlatools Server fully implements 12 Factor best practices and makes developing and deployment Pages sites truly frictionless!
+For the rebuild of [Joomlatools.com](https://www.joomlatools.com) we wanted a better a hosting solution that adheres to the [12 Factor App methodology](https://12factor.net), something traditional hosting cannot provide for. To solve this we decided to create our own application server. Joomlatools Server fully implements 12 Factor best practices and makes developing and deployment Joomla CMS and Joomlatools Pages sites truly frictionless!
 
 ## What problems does it solve?
 
