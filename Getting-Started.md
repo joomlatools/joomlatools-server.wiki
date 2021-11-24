@@ -24,7 +24,7 @@ For more info: https://getcomposer.org/doc/03-cli.md#create-project
 
 ### Via Clone
 
-You can also **clone** the repository using Git by issueing the following command in your terminal: 
+You can also **clone** the repository using Git by issuing the following command in your terminal: 
 
 ```
 git clone https://github.com/joomlatools/joomlatools-server
@@ -153,7 +153,7 @@ For more info see: https://fly.io/docs/flyctl/launch/
 
 #### Deploy your server
 
-Once the app is created you can deploy it using the following command. Fly will use your local Docker deamon if its' running, if not it will use a remote builder app.
+Once the app is created you can deploy it using the following command. Fly will use your local Docker daemon if its' running, if not it will use a remote builder app.
 
 `flyctl deploy`
 
