@@ -35,7 +35,7 @@ For more info: https://docs.github.com/en/repositories/creating-and-managing-rep
 
 ### Via Fork
 
-Finally you can also **fork** the repository through Github, this can only be done through the Github user interface. For mor information: https://docs.github.com/en/get-started/quickstart/fork-a-repo#fork-an-example-repository
+Finally you can also **fork** the repository through Github, this can only be done through the Github user interface. For more information: https://docs.github.com/en/get-started/quickstart/fork-a-repo#fork-an-example-repository
 
 # Development
 
